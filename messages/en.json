@@ -1,0 +1,48 @@
+{
+  "header": {
+    "brand": "Mango Store",
+    "features": "Features",
+    "dashboards": "Dashboards",
+    "varieties": "Varieties",
+    "pricing": "Pricing",
+    "search": "Search products, categories",
+    "signin": "Sign in",
+    "cart": "Cart"
+  },
+  "hero": {
+    "title": "Professional Mango E-Commerce Platform",
+    "subtitle": "Complete multi-tier system with Admin, User & Super Admin dashboards. Built for serious mango sellers.",
+    "stat1": "15+",
+    "stat1_label": "Database Tables",
+    "stat2": "3",
+    "stat2_label": "User Roles",
+    "stat3": "7",
+    "stat3_label": "Mango Varieties",
+    "cta1": "Get Started Now",
+    "cta2": "View Documentation"
+  },
+  "content_boost": {
+    "users": "4000+",
+    "users_label": "Mango Lovers Served",
+    "satisfaction": "99.8%",
+    "satisfaction_label": "Customer Satisfaction",
+    "orders": "50K+",
+    "orders_label": "Orders Processed",
+    "regions": "50+",
+    "regions_label": "Regions Covered"
+  },
+  "products": {
+    "chaunsa": "Chaunsa Mango",
+    "chaunsa_desc": "Premium Pakistani variety with golden color and rich flavor",
+    "sindhri": "Sindhri Mango",
+    "sindhri_desc": "Large, elongated mangoes with excellent taste",
+    "anwar": "Anwar Ratol",
+    "anwar_desc": "Small, sweet mangoes perfect for direct consumption",
+    "langra": "Langra Mango",
+    "langra_desc": "Green mango with distinctive fiber and sweetness"
+  },
+  "varieties": {
+    "title": "Our Mango Varieties",
+    "subtitle": "Discover the finest selection of mangoes from around the world"
+  }
+}
