@@ -37,27 +37,28 @@ export default function ProductGrid() {
     <section className="px-4 py-20">
       <div className="mx-auto max-w-7xl">
         <h2 className="text-3xl font-bold mb-12 text-center">
-          Featured <span className="text-accent">Products</span>
+          Featured <span className="gradient-text">Products</span>
         </h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {products.map((product, i) => (
             <div
               key={i}
-              className="group border border-slate-700 rounded-lg overflow-hidden hover:border-accent/50 transition hover:-translate-y-1"
+              className="group card card-hover"
             >
               <div className="relative h-48 bg-slate-800 overflow-hidden">
                 <img
                   src={product.image}
                   alt={product.name}
-                  className="w-full h-full object-cover group-hover:scale-110 transition"
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
               </div>
               <div className="p-4">
-                <h3 className="font-bold mb-2">{product.name}</h3>
+                <h3 className="font-bold mb-2 group-hover:text-accent transition">{product.name}</h3>
                 <p className="text-sm text-slate-400 mb-4">{product.desc}</p>
                 <div className="flex justify-between items-center">
                   <span className="text-lg font-bold text-accent">{product.price}</span>
-                  <button className="px-3 py-2 bg-accent text-darker rounded hover:opacity-90 transition">
+                  <button className="px-3 py-2 bg-accent text-darker rounded hover:shadow-lg hover:shadow-accent/50 transition-all duration-300 font-semibold">
                     Add
                   </button>
                 </div>

@@ -33,13 +33,17 @@ export default function ContentBoost() {
   ];
 
   return (
-    <section className="px-4 py-20 border-y border-slate-800 bg-gradient-to-r from-accent/5 via-transparent to-accent-2/5">
+    <section className="px-4 py-20 border-y border-slate-800 bg-gradient-accent">
       <div className="mx-auto max-w-7xl">
         <div className="grid md:grid-cols-4 gap-8">
-          {stats.map((stat) => (
-            <div key={stat.key} className="text-center">
-              <div className="text-4xl mb-4">{stat.icon}</div>
-              <div className="text-3xl font-bold bg-gradient-to-r from-accent to-accent-2 bg-clip-text text-transparent mb-2">
+          {stats.map((stat, i) => (
+            <div 
+              key={stat.key} 
+              className="text-center glass p-6 rounded-lg hover:shadow-glow transition"
+              style={{ animationDelay: `${i * 100}ms` }}
+            >
+              <div className="text-4xl mb-4 animate-float">{stat.icon}</div>
+              <div className="text-3xl font-bold gradient-text mb-2">
                 {stat.value}
               </div>
               <div className="text-slate-400">{stat.label}</div>

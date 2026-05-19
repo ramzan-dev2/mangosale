@@ -68,25 +68,30 @@ export default function VarietiesSection() {
     <section id="varieties" className="px-4 py-20 border-t border-slate-800">
       <div className="mx-auto max-w-7xl">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">{t('title')}</h2>
+          <h2 className="text-3xl font-bold mb-4 gradient-text">{t('title')}</h2>
           <p className="text-slate-400">{t('subtitle')}</p>
         </div>
 
         <div className="space-y-12">
           {varieties.map((variety, i) => (
-            <div key={i} className="border border-slate-700 rounded-lg p-8 hover:border-accent/50 transition">
-              <h3 className="text-2xl font-bold mb-6 text-accent">{variety.name}</h3>
+            <div 
+              key={i} 
+              className="card card-hover p-8"
+              style={{ animationDelay: `${i * 50}ms` }}
+            >
+              <h3 className="text-2xl font-bold mb-6 gradient-text">{variety.name}</h3>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 {variety.images.map((img, j) => (
                   <div
                     key={j}
-                    className="relative h-48 rounded-lg overflow-hidden border border-slate-700 group"
+                    className="relative h-48 rounded-lg overflow-hidden border border-slate-700 group hover:border-accent/50 transition"
                   >
                     <img
                       src={img}
                       alt={`${variety.name} ${j + 1}`}
-                      className="w-full h-full object-cover group-hover:scale-110 transition"
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
                   </div>
                 ))}
               </div>
