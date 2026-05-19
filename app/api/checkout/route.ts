@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { supabaseServer } from '@/lib/supabaseServer';
+import { getSupabaseServer } from '@/lib/supabaseServer';
 
 type CheckoutItem = {
   productId: string;
@@ -26,6 +26,15 @@ type ProductRow = {
 const isValidQty = (qty: number) => Number.isFinite(qty) && qty > 0;
 
 export async function POST(request: Request) {
+  let supabaseServer;
+
+  try {
+    supabaseServer = getSupabaseServer();
+  } catch (error) {
+    const message = error instanceof Error ? error.message : 'Missing Supabase server env vars.';
+    return NextResponse.json({ error: message }, { status: 500 });
+  }
+
   let payload: CheckoutPayload;
 
   try {
